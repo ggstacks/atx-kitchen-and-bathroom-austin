@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>ATX Kitchen and bathroom Austin - Home Remodeling News</title>
+    <link>https://{username}.github.io/{repo}</link>
+    <description>Latest home remodeling news and tips from ATX Kitchen and bathroom Austin in Austin, TX.</description>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 08 May 2026 13:14:24 GMT</lastBuildDate>
+    <atom:link href="https://{username}.github.io/{repo}/feed.xml" rel="self" type="application/rss+xml"/>
+    <managingEditor>info@atxkitchenandbathroomaustin.com (ATX Kitchen and bathroom Austin)</managingEditor>
+    <webMaster>info@atxkitchenandbathroomaustin.com (ATX Kitchen and bathroom Austin)</webMaster>
+    
+  </channel>
+</rss>
